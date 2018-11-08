@@ -1,5 +1,6 @@
 Welcome to the Arkiim.github.io wiki!
-# Travail de maturité 2018 : `<br>`Sites Web : Du Passé au Futur en Passant par la Création 
+# Travail de maturité 2018 : 
+Sites Web : Du Passé au Futur en Passant par la Création 
 ## Résumé :
 Ce travail de maturité a la particularité d'allier le fond à la forme. C'est pourquoi, le rapport écrit a été conçu comme un site Web. Aucune version papier n'est donc publiée.
 Il est notamment question de programmation, en particulier le langage à balise HTML et le CSS qui le complète pour la mise en forme.
