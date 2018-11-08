@@ -1,7 +1,7 @@
 Welcome to the Arkiim.github.io wiki!
 # PAGE DE RÉSUMÉ :
-# Résumé du Travail de maturité 2018
-# Titre du TM : Sites Web : Du Passé au Futur en Passant par la Création 
+## Résumé du Travail de maturité 2018
+## Titre du TM : Sites Web : Du Passé au Futur en Passant par la Création 
 
 ## Résumé :
 Ce travail de maturité a la particularité d'allier le fond à la forme. C'est pourquoi, le rapport écrit a été conçu comme un site Web. Aucune version papier n'est donc publiée.
@@ -9,8 +9,8 @@ Il est notamment question de programmation, en particulier le langage à balise 
 Contrairement à un texte papier qui se lit en continu, un site Web contient des liens hypertextes permettant de naviguer d'une partie à l'autre de manière imbriquée.
 Le plan du site est le suivant :
 
-### # 0)	### Page de garde / Introduction
-### # 1)	L'Histoire du Web
+### 0)	Page de garde / Introduction
+### 1)	L'Histoire du Web
 a)	Notions Fondamentales
 b)	W3C
 c)	Web 1.0
